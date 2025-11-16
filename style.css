@@ -1,0 +1,388 @@
+* {
+  margin: 0;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 15px;
+  margin-left: 15px;
+  padding-bottom: 15px;
+}
+.right {
+  display: flex;
+  align-items: center;
+}
+.p1 {
+  padding: 10px;
+}
+
+.sharq1 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+.nkar1 {
+  width: 100%;
+  border-radius: 7px;
+}
+.column {
+  width: 70%;
+  display: none;
+  margin: 30px auto;
+  position: absolute;
+  left: 0;
+  width: 100%;
+  top: 40px;
+  z-index: 100;
+  background-color: white;
+}
+.sharq1 {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin: 20px auto;
+}
+.txt {
+  width: 21%;
+}
+.txt1 {
+  position: relative;
+}
+img {
+  width: 100%;
+}
+.txt0 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  top: 0;
+  left: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+.txt1:hover .txt0 {
+  display: flex;
+}
+.fa-thumbs-up {
+  color: white;
+}
+.pp2 {
+  background: black;
+  border-radius: 15px;
+  padding: 10px;
+  color: white;
+}
+video {
+  width: 100%;
+}
+
+.column2 {
+  position: absolute;
+  top: 45px;
+  left: 20%;
+  width: 60%;
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+  display: none;
+}
+.d2 {
+  margin-top: 30px;
+}
+.d4 {
+  margin-top: 30px;
+  padding-left: 10px;
+}
+.d3 {
+  padding-left: 10px;
+}
+.dzax {
+  display: flex;
+}
+.gic {
+  height: 150px;
+  width: 1px;
+  background-color: #ccc;
+}
+.fa-angle-right {
+  padding-left: 5px;
+}
+
+.conteiner00 {
+  background-color: rgb(139, 131, 126);
+  padding: 80px;
+}
+.box {
+  width: 60%;
+  margin: 30px auto;
+  display: flex;
+  overflow: hidden;
+}
+.vd1 {
+  width: 100%;
+}
+.gcer00 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.p100 {
+  width: 70px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 40px;
+  background: white;
+  margin: 10px 30px;
+}
+.p101 {
+  width: 90px;
+  height: 10px;
+  background: white;
+  border-radius: 15px;
+  margin: 10px 5px;
+}
+.p102 {
+  width: 30px;
+  height: 10px;
+  background: white;
+  border-radius: 15px;
+  margin: 10px 5px;
+}
+.text {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  font-family: tcomMed, HelveticaNeueMedium, Helvetica Neue Medium, Arial,
+    sans-serif;
+}
+.text1 {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+  font-family: tcomMed, HelveticaNeueMedium, Helvetica Neue Medium, Arial,
+    sans-serif;
+}
+.but {
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+}
+.guyner87 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.div87b {
+  border: 1px solid #000;
+  border-radius: 50%;
+  padding: 5px;
+  background: white;
+}
+.div871 {
+  width: 50px;
+  border-radius: 50%;
+  height: 50px;
+  background: blue;
+  margin: 10px;
+}
+.div872 {
+  width: 50px;
+  border-radius: 50%;
+  height: 50px;
+  background: brown;
+  margin: 10px;
+}
+.div873 {
+  width: 50px;
+  border-radius: 50%;
+  height: 50px;
+  background: red;
+  margin: 10px;
+}
+.div874 {
+  width: 50px;
+  border-radius: 50%;
+  height: 50px;
+  background: white;
+  border: 1px solid #000;
+  margin: 10px;
+}
+.div875 {
+  width: 50px;
+  border-radius: 50%;
+  height: 50px;
+  background: black;
+  margin: 10px;
+}
+.box87 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 60px;
+}
+.box87 img {
+  width: 60%;
+}
+.box87 p {
+  font-size: 40px;
+}
+.name87 {
+  text-align: center;
+  font-size: 40px;
+}
+.txt87 {
+  font-family: tcomMed, HelveticaNeueMedium, Helvetica Neue Medium, Arial,
+    sans-serif;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  padding-top: 45px;
+  font-size: 55px;
+  letter-spacing: 2px;
+}
+.txt87v {
+  font-family: tcomLight, HelvNeueLight, Helvetica Neue Light, Arial, sans-serif;
+  padding-top: 45px;
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+.text87 {
+  width: 53%;
+  margin: 0 auto;
+}
+.name87v {
+  font-family: tcomLight, HelvNeueLight, Helvetica Neue Light, Arial, sans-serif;
+  padding-top: 45px;
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+.video {
+  width: 100%;
+  margin: 50px auto;
+}
+.greyik {
+  background-color: #f1f1f1;
+  padding: 90px;
+}
+.disc87 {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 50px;
+}
+.ddis {
+  width: 75%;
+  border-radius: 3%;
+  
+}
+
+.techn {
+  margin: 25px 20px 10px;
+
+  font-size: 20px;
+  font-family: tcomLight, HelvNeueLight, Helvetica Neue Light, Arial, sans-serif;
+  font-weight: 400;
+}
+.techn870 {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+.brd {
+  display: flex;
+  justify-content: center;
+}
+.dzx {
+  width: 150px;
+  height: 1vh;
+  background: black;
+}
+.aj88 {
+  width: 150px;
+  height: 1vh;
+  background: grey;
+}
+#nkrr1 {
+  display: none;
+  margin: 50px auto;
+}
+.pp{
+  position: absolute;
+  top: 330px;
+  right: 0;
+  left:10px;
+  width: 200px;
+  height: 100px;
+}
+.disc1{
+  position: relative;
+
+}
+.lrn{
+  border-color: #f1f1f1;
+  border-radius: 10px;
+  padding: 10px;
+}
+.disc2{
+  position: relative;
+}
+.pp1{
+  position: absolute;
+  top: 285px;
+  right: 0;
+  left:10px;
+  width: 200px;
+  height: 100px;
+}
+.disc3{
+  position: relative;
+}
+.ppp2{
+  position: absolute;
+  bottom:0;
+  right: 0;
+  left:10px;
+  width: 200px;
+  /* height: 100px; */
+}
+.diss{
+  color:white;
+  font-size:25px;
+  font-family: tcomLight, HelvNeueLight, Helvetica Neue Light, Arial, sans-serif
+}
+.diss1{
+  color:white;
+  font-family: tcomLight, HelvNeueLight, Helvetica Neue Light, Arial, sans-serif
+}
+.ppp2j{
+  display: none;
+}
+.diss{
+  display:none
+}
+.diss1{
+  display:none
+}
+
+@media screen and (max-width: 480px) {
+  .right{
+    display: none;
+    
+  }
+ 
+}
